@@ -87,10 +87,8 @@ h3 { font-size: 28px; line-height: 1.2; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 10; background: var(--gradient); }
 .header-inner { min-height: var(--header-h); padding-top: 14px; padding-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--purple); }
-.brand img { display: block; }
-.brand-name { font-weight: 700; font-size: 30px; letter-spacing: .01em; }
-.brand-sub { font-style: italic; font-weight: 500; font-size: 18px; }
+.brand { display: flex; align-items: center; }
+.brand img { display: block; height: 56px; width: auto; }
 .main-nav { display: flex; flex-wrap: wrap; gap: 26px; align-items: center; font-size: 15px; font-weight: 600; }
 .main-nav a { text-decoration: none; color: var(--purple); }
 .main-nav .btn { padding: 12px 24px; color: #fff; }
@@ -224,7 +222,7 @@ h3 { font-size: 28px; line-height: 1.2; }
   .header-inner { padding-top: 10px; padding-bottom: 10px; gap: 8px; }
   .main-nav { width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 18px; font-size: 14px; white-space: nowrap; scrollbar-width: none; }
   .main-nav .btn { padding: 8px 16px; }
-  .brand-name { font-size: 24px; }
+  .brand img { height: 44px; }
   .hero h1 { font-size: 38px; }
   .hero-copy { padding-bottom: 24px; }
   h2, .join-copy h2 { font-size: 32px; }

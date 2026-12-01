@@ -28,8 +28,6 @@ To update a PDF, overwrite the file and keep its name.
 | What | Where | Now |
 | --- | --- | --- |
 | Data policy | Footer | `#` |
-| New logo | Header, section titles, favicon (`img/logo-mark.png`) | Logo from the design |
-| Photos | Throughout | `img/*` from the design; replace with higher-res files of the same names |
 
 ## Moving hosting
 
