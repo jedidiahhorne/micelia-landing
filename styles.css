@@ -80,7 +80,7 @@ h3 { font-size: 28px; line-height: 1.2; }
 .btn-lg { padding: 16px 36px; font-weight: 800; font-size: 17px; }
 .btn-purple, .btn-purple:hover { background: var(--purple); color: #fff; }
 .btn-blue, .btn-blue:hover { background: var(--blue); color: #fff; }
-.btn-coral, .btn-coral:hover { background: var(--coral); color: var(--ink); }
+.btn-coral, .btn-coral:hover { background: var(--coral); color: #fff; }
 .btn-dark, .btn-dark:hover { background: var(--ink); color: #fff; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
 
