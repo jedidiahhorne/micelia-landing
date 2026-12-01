@@ -29,6 +29,12 @@ To update a PDF, overwrite the file and keep its name.
 | --- | --- | --- |
 | Data policy | Footer | `#` |
 
+## Editing styles
+
+GitHub Pages lets browsers cache `styles.css` for 10 minutes. After changing
+it, bump the number in `styles.css?v=…` in `index.html` so visitors get the
+new file straight away.
+
 ## Moving hosting
 
 Any static host works (Netlify, Cloudflare Pages, S3, the client's server):
