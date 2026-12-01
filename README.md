@@ -20,14 +20,9 @@ Each link has a `<!-- LINK: … -->` comment just above it in `index.html`.
 | Join form | "Únete como usuaria", "Únete a la Red", "Quiero unirme" | `https://forms.gle/zk1Djorbyr3Mafjd8` (3 places) |
 | Study PDF | "Accede aquí" | `docs/estudio.pdf` (the MICELIA report) |
 | Scholarship PDF | "Postula a una beca" | `docs/beca.pdf` (Hystelica–MICELIA scholarship call) |
+| Data policy PDF | Footer, "Política de tratamiento de datos" | `docs/politica-datos.pdf` |
 
 To update a PDF, overwrite the file and keep its name.
-
-## Still to come
-
-| What | Where | Now |
-| --- | --- | --- |
-| Data policy | Footer | `#` |
 
 ## Editing styles
 
