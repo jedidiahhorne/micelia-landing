@@ -24,10 +24,6 @@ Each link to swap has a `<!-- LINK: … -->` comment just above it in `index.htm
 | Data policy | Footer | `#` | Data policy URL |
 | Photos | Throughout | `img/*` taken from the design | Higher-res files with the same names |
 
-The marketplace section keeps two highlighted bits from the design
-(`[Otro sello]` and the AI agent sentence): they were marked as pending in
-the original, so they're waiting on the client's final copy.
-
 ## Moving hosting
 
 Any static host works (Netlify, Cloudflare Pages, S3, the client's server):

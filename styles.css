@@ -34,7 +34,6 @@ img { max-width: 100%; }
 a { color: var(--purple); }
 a:hover { color: var(--purple-dark); }
 strong { color: var(--ink); }
-mark { background: #FFF1A8; padding: 0 4px; border-radius: 4px; color: inherit; }
 
 /* Anchor targets land below the sticky header */
 section[id], [id="estudio"] { scroll-margin-top: calc(var(--header-h) + 12px); }
