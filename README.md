@@ -20,6 +20,7 @@ Each link has a `<!-- LINK: … -->` comment just above it in `index.html`.
 | Join form | "Únete como usuaria", "Únete a la Red", "Quiero unirme" | `https://forms.gle/zk1Djorbyr3Mafjd8` (3 places) |
 | Study PDF | "Accede aquí" | `docs/estudio.pdf` (the MICELIA report) |
 | Scholarship PDF | "Postula a una beca" | `docs/beca.pdf` (Hystelica–MICELIA scholarship call) |
+| Donations | "Donar" (top of the hero) | `#` for now. Replace with the GoFundMe URL and add `target="_blank" rel="noopener"` |
 | Data policy PDF | Footer, "Política de tratamiento de datos" | `docs/politica-datos.pdf` |
 
 To update a PDF, overwrite the file and keep its name.

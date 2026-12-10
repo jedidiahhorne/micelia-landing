@@ -234,3 +234,35 @@ h3 { font-size: 28px; line-height: 1.2; }
   .audiences, .gallery, .activities, .problem-grid { grid-template-columns: 1fr; }
   .feature-img, .course-img { flex-basis: 100%; width: 100%; max-width: 260px; }
 }
+
+/* Hero actions */
+.hero-actions { margin-top: 0; margin-bottom: 8px; }
+
+/* Calendar */
+#calendario { padding-top: 24px; }
+.cal { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+.cal-month { background: var(--grey); border-radius: 24px; padding: 22px 12px 24px; display: flex; flex-direction: column; gap: 18px; }
+.cal-name { font-size: 26px; font-weight: 800; padding-left: 6px; }
+.m-enero .cal-name { color: var(--purple-dark); }
+.m-febrero .cal-name { color: var(--coral); }
+.m-marzo .cal-name { color: var(--purple); }
+.m-abril .cal-name { color: var(--blue); }
+.m-mayo .cal-name { color: #A8321F; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); row-gap: 4px; text-align: center; font-size: 14px; }
+.cal-dow { font-weight: 700; color: var(--muted); padding-bottom: 6px; }
+.cal-day { height: 36px; display: flex; align-items: center; justify-content: center; color: var(--ink); }
+.cal-day > span { width: 100%; max-width: 32px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+.ev { font-weight: 800; color: #fff; cursor: default; }
+.ev-purple { background: var(--purple); }
+.ev-coral { background: var(--coral); }
+.ev-blue { background: var(--blue); }
+.ev-dark { background: var(--ink); }
+.ev-ring { background: #fff; color: var(--purple-dark); box-shadow: inset 0 0 0 2px var(--purple-dark); }
+.range-pink { background: #F4E4F8; }
+.range-blue, .key-range { background: #E4EAFD; }
+.range-grey { background: #E6E6E9; }
+.cal-note { font-size: 14px; color: var(--text); padding: 0 6px; }
+.cal-legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 15px; color: var(--ink); }
+.cal-legend li { display: flex; align-items: center; gap: 10px; }
+.key { flex: 0 0 22px; width: 22px; height: 22px; border-radius: 50%; }
+.key-range { border-radius: 4px; }
